@@ -1,47 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 220" width="1600" height="220" role="img" aria-labelledby="outroTitle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 180" width="1600" height="180" role="img" aria-labelledby="outroTitle outroDesc">
   <title id="outroTitle">Stay curious. Make odd things. Thanks for stopping by.</title>
-  <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.25" fill="#F2E9DA" opacity=".12"/>
-    </pattern>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF6B35" stop-opacity=".4"/>
-      <stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip">
-      <rect width="1600" height="220" rx="24"/>
-    </clipPath>
-  </defs>
+  <desc id="outroDesc">A dark green chess-club closing banner with cream and gold serif text, a knight emblem in a brass orbit, small chess pieces and sparks.</desc>
   <style>
+    .display { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; }
+    .italic { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
     .mono { font-family: 'Courier New', Courier, monospace; }
-    .heavy { font-family: 'Arial Black', 'Helvetica Neue', Impact, sans-serif; font-weight: 900; }
-    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+    .piece { font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', 'Arial Unicode MS', sans-serif; }
   </style>
-  <g clip-path="url(#clip)">
-    <rect width="1600" height="220" fill="#0B0C10"/>
-    <rect width="1600" height="220" fill="url(#dots)"/>
-    <circle cx="1420" cy="90" r="260" fill="url(#glow)"/>
-    <rect x="0" y="0" width="1600" height="5" fill="#FF6B35"/>
+  <defs>
+    <clipPath id="cardClip"><rect width="1600" height="180" rx="20"/></clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091511"/>
+      <stop offset=".46" stop-color="#0d1d17"/>
+      <stop offset="1" stop-color="#08120e"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff7837" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#ff7837" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ff7837" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b3d"/>
+      <stop offset=".48" stop-color="#e8b56a"/>
+      <stop offset="1" stop-color="#e8b56a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".3" stop-color="#000"/>
+      <stop offset=".64" stop-color="#777"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="rightFade" maskUnits="userSpaceOnUse" x="0" y="0" width="1600" height="180">
+      <rect width="1600" height="180" fill="url(#fadeH)"/>
+    </mask>
+    <pattern id="bgCheck" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)">
+      <rect width="46" height="46" fill="#f4ead5" fill-opacity=".055"/>
+      <rect x="46" y="46" width="46" height="46" fill="#f4ead5" fill-opacity=".055"/>
+    </pattern>
+    <radialGradient id="embGrad" cx=".36" cy=".28" r=".8">
+      <stop offset="0" stop-color="#285747"/>
+      <stop offset=".52" stop-color="#10271f"/>
+      <stop offset="1" stop-color="#091510"/>
+    </radialGradient>
+    <filter id="pieceShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity=".48"/>
+    </filter>
+  </defs>
 
-    <text x="72" y="62" class="mono" font-size="14" font-weight="700" letter-spacing="3" fill="#DFFF4F">BEFORE YOU GO</text>
-    <text x="72" y="135" class="heavy" font-size="62" letter-spacing="-1" fill="#F2E9DA">STAY CURIOUS.</text>
-    <text x="696" y="135" class="serif" font-size="47" fill="#FF9A6A">Make odd things.</text>
+  <g clip-path="url(#cardClip)">
+    <rect width="1600" height="180" fill="url(#bgGrad)"/>
+    <rect width="1600" height="180" fill="url(#bgCheck)" mask="url(#rightFade)"/>
+    <ellipse cx="1315" cy="80" rx="380" ry="180" fill="url(#warmGlow)"/>
 
-    <text x="72" y="184" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#8F8A80">PONK878 / DESIGN RADIO / ALWAYS EXPERIMENTING</text>
-    <text x="1528" y="184" text-anchor="end" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#8F8A80">THANKS FOR STOPPING BY</text>
+    <rect x="34" y="0" width="1170" height="2" fill="url(#topLine)"/>
 
-    <!-- asterisk stamp -->
-    <g transform="translate(1430 104)">
-      <circle r="68" fill="none" stroke="#F2E9DA" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 9"/>
-      <g stroke="#62E6D9" stroke-width="11" stroke-linecap="round">
-        <path d="M0 -43 V43"/>
-        <path d="M0 -43 V43" transform="rotate(45)"/>
-        <path d="M0 -43 V43" transform="rotate(90)"/>
-        <path d="M0 -43 V43" transform="rotate(135)"/>
-      </g>
-      <circle r="10" fill="#DFFF4F"/>
+    <g stroke="#f4ead5" stroke-opacity=".28" fill="none">
+      <path d="M18 27 V18 H27"/>
+      <path d="M1573 18 H1582 V27"/>
+      <path d="M18 153 V162 H27"/>
+      <path d="M1573 162 H1582 V153"/>
     </g>
-    <path d="M1290 40 C1293 54 1299 60 1313 63 C1299 66 1293 72 1290 86 C1287 72 1281 66 1267 63 C1281 60 1287 54 1290 40 Z" fill="#FF6B35"/>
-    <path d="M1556 158 C1558 168 1562 172 1572 174 C1562 176 1558 180 1556 190 C1554 180 1550 176 1540 174 C1550 172 1554 168 1556 158 Z" fill="#B8A1FF"/>
+
+    <g class="mono" font-weight="700" fill="#d7e84a" font-size="9.5" letter-spacing="1.7">
+      <text x="40" y="44" class="piece" font-size="13" fill="#d7e84a" stroke="none">♟</text>
+      <text x="60" y="43">BEFORE YOU GO</text>
+      <path d="M192 40 H258" stroke="#d7e84a" stroke-opacity=".5" stroke-width="1"/>
+    </g>
+
+    <text x="38" y="105" class="display" font-size="60" letter-spacing="-2.4" fill="#f4ead5">STAY <tspan fill="#e8b56a">CURIOUS.</tspan></text>
+    <text x="575" y="104" class="italic" font-size="45" fill="#ff8a57">Make odd things.</text>
+
+    <text x="40" y="138" class="mono" font-weight="700" font-size="8.5" letter-spacing="1.5" fill="#f4ead5" fill-opacity=".5">
+      <tspan fill="#e8b56a" fill-opacity=".82">PONK878</tspan>  /  DESIGN RADIO  /  ALWAYS EXPERIMENTING
+    </text>
+
+    <g>
+      <circle cx="1360" cy="76" r="62" fill="none" stroke="#e8b56a" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/>
+      <circle cx="1420" cy="31" r="3.5" fill="#ff6b3d"/>
+      <circle cx="1307" cy="122" r="3" fill="#2bb69a"/>
+      <circle cx="1360" cy="76" r="43" fill="none" stroke="#e8b56a" stroke-opacity=".1" stroke-width="7"/>
+      <circle cx="1360" cy="76" r="36" fill="url(#embGrad)" stroke="#e8b56a" stroke-width="2"/>
+      <text x="1360" y="76" class="piece" font-size="54" text-anchor="middle" dominant-baseline="central" fill="#f4ead5" stroke="#091510" stroke-width="2.2" paint-order="stroke" filter="url(#pieceShadow)">♞</text>
+
+      <g class="piece" text-anchor="middle" dominant-baseline="central" fill="#f4ead5" fill-opacity=".62" filter="url(#pieceShadow)">
+        <text x="1310" y="56" font-size="29" transform="rotate(-9 1310 56)">♜</text>
+        <text x="1532" y="58" font-size="27" transform="rotate(8 1532 58)">♟</text>
+      </g>
+
+      <g fill="#ff6b3d" transform="translate(1486 18) scale(.72)">
+        <path d="M10 1 L12.6 7.4 L19 10 L12.6 12.6 L10 19 L7.4 12.6 L1 10 L7.4 7.4 Z"/>
+      </g>
+      <g fill="#d7e84a" transform="translate(1502 107) scale(.82)">
+        <path d="M10 1 L12.6 7.4 L19 10 L12.6 12.6 L10 19 L7.4 12.6 L1 10 L7.4 7.4 Z"/>
+      </g>
+      <g fill="#e8b56a" transform="translate(1288 92) scale(.48)">
+        <path d="M10 1 L12.6 7.4 L19 10 L12.6 12.6 L10 19 L7.4 12.6 L1 10 L7.4 7.4 Z"/>
+      </g>
+
+      <text x="1360" y="156" class="mono" font-size="8.5" letter-spacing="1.7" text-anchor="middle" fill="#f4ead5" fill-opacity=".55">THANKS FOR STOPPING BY  ·  GG</text>
+    </g>
+
+    <text x="1574" y="44" class="mono" font-size="8" letter-spacing="2.2" fill="#e8b56a" fill-opacity=".42" transform="rotate(90 1574 44)">A–H  ·  1–8</text>
   </g>
+  <rect x=".5" y=".5" width="1599" height="179" rx="19.5" fill="none" stroke="#f4ead5" stroke-opacity=".14"/>
 </svg>
