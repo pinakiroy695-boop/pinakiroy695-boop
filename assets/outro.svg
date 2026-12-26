@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 220" width="1600" height="220" role="img" aria-labelledby="outroTitle">
+  <title id="outroTitle">Stay curious. Make odd things. Thanks for stopping by.</title>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#F2E9DA" opacity=".12"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF6B35" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="1600" height="220" rx="24"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'Courier New', Courier, monospace; }
+    .heavy { font-family: 'Arial Black', 'Helvetica Neue', Impact, sans-serif; font-weight: 900; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1600" height="220" fill="#0B0C10"/>
+    <rect width="1600" height="220" fill="url(#dots)"/>
+    <circle cx="1420" cy="90" r="260" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1600" height="5" fill="#FF6B35"/>
+
+    <text x="72" y="62" class="mono" font-size="14" font-weight="700" letter-spacing="3" fill="#DFFF4F">BEFORE YOU GO</text>
+    <text x="72" y="135" class="heavy" font-size="62" letter-spacing="-1" fill="#F2E9DA">STAY CURIOUS.</text>
+    <text x="696" y="135" class="serif" font-size="47" fill="#FF9A6A">Make odd things.</text>
+
+    <text x="72" y="184" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#8F8A80">PONK878 / DESIGN RADIO / ALWAYS EXPERIMENTING</text>
+    <text x="1528" y="184" text-anchor="end" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#8F8A80">THANKS FOR STOPPING BY</text>
+
+    <!-- asterisk stamp -->
+    <g transform="translate(1430 104)">
+      <circle r="68" fill="none" stroke="#F2E9DA" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 9"/>
+      <g stroke="#62E6D9" stroke-width="11" stroke-linecap="round">
+        <path d="M0 -43 V43"/>
+        <path d="M0 -43 V43" transform="rotate(45)"/>
+        <path d="M0 -43 V43" transform="rotate(90)"/>
+        <path d="M0 -43 V43" transform="rotate(135)"/>
+      </g>
+      <circle r="10" fill="#DFFF4F"/>
+    </g>
+    <path d="M1290 40 C1293 54 1299 60 1313 63 C1299 66 1293 72 1290 86 C1287 72 1281 66 1267 63 C1281 60 1287 54 1290 40 Z" fill="#FF6B35"/>
+    <path d="M1556 158 C1558 168 1562 172 1572 174 C1562 176 1558 180 1556 190 C1554 180 1550 176 1540 174 C1550 172 1554 168 1556 158 Z" fill="#B8A1FF"/>
+  </g>
+</svg>
